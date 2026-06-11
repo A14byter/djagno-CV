@@ -1,0 +1,91 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Resume</title>
+    <link rel="stylesheet" href="{% static 'pdf/resume.css' %}">
+</head>
+<body>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+        {% if error %}
+        <p>{{error}}</p>
+        {% endif %}
+        <label for="name">Name</label>
+                
+        {% if context.session_name != '' %}
+        <input type="text" name="name" id="name" value="{{context.session_name}}">
+        {% else %}
+        <input type="text" name="name" id="name">
+        {% endif %}
+        <br>
+
+
+        
+        <label for="last_name"> Last Name</label>
+        {% if context.session_last_name != '' %}
+        <input type="text" name="last_name" id="last_name" value="{{context.session_last_name}}">
+        {% else %}
+        <input type="text" name="last_name" id="last_name">
+        {% endif %}
+
+        <br>
+
+        <label for="age">Age</label>
+        {% if context.session_age != '' %}
+        <input type="text" name="age" id="age" value="{{context.session_age}}">
+        {% else %}
+         <input type="text" name="age" id="age" >
+         {% endif %}
+        
+        <br>
+
+        <label for="phone_number">Phone Number</label>
+        {% if context.session_phone_number  %}
+        <input type="text" name="phone_number" id="phone_number" value="{{context.session_phone_number}}">
+        {% else %}
+        <input type="text" name="phone_number" id="phone_number" >
+         {% endif %}
+
+        <br>
+
+        <label for="education">Education</label>
+        <textarea name="education" id="education">
+              {% if context.session_education %}
+              {{ context.session_education}}
+              {% endif %}
+           
+
+            </textarea>
+
+        
+        <br>
+
+        <label for="biography">biography</label>
+        <textarea name="biography" id="biography">
+            {% if context.session_biography %}
+              {{ context.session_biography}}
+              {% endif %}
+           
+        </textarea>
+        <br>
+        
+
+        <label for="sumuury">sumuury</label>
+        <textarea name="sumuury" id="sumuury">
+            {% if context.session_sumuury %}
+              {{ context.session_sumuury}}
+              {% endif %}
+            
+            
+        </textarea>
+        <br>
+
+        <button type="submit">add</button>
+    </form>
+    
+</body>
+</html>

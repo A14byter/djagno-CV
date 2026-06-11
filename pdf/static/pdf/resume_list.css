@@ -1,0 +1,23 @@
+.main{
+    height:auto;
+    width: 30%;
+   margin-left: 35%;
+   background-color: blanchedalmond;
+   border-radius: 10px;
+   padding-top: 20px;
+}
+
+
+.section{
+    width: 75%;
+    background-color: azure;
+    text-align: center;
+    margin-left: 12%;
+}
+button{
+    margin-bottom: 10px;
+    background-color: rgba(59, 156, 173, 0.5);
+    
+    height: 30px;
+    border-radius: 5px 5px;
+}

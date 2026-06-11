@@ -1,0 +1,37 @@
+*
+
+
+form{
+    background-color: burlywood;
+    width: 35%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 35%;
+}
+textarea{
+    resize: none;
+    width: 75%;
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 10px 10px solid black;
+    background-color: azure;
+    cursor: auto;
+    border: rgb(38, 196, 17) dotted 3px;
+    
+}
+input{height: 30px;
+    background-color: azure;
+    border: rgb(30, 134, 68) dotted 3px;
+}
+
+
+
+button{
+    background-color: rgb(72, 151, 151);
+    width: 30%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    height: 40px;
+}

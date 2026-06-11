@@ -1,0 +1,33 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'pdf/pdf.css' %}">
+    <title>Resume.pdf</title>
+</head>
+<body>
+    <section clas="main">
+
+    <h1 class="head">Resume</h1>
+    
+        <div><h2>Name</h2><h3>{{resume.name}} {{resume.last_name}}</h3>
+            
+
+        </div>
+        <hr>
+        <p>age: {{resume.age}}</p>
+        <hr>
+        <p>phone number: {{resume.phone_number}}</p>
+        <hr>
+        <p>education: {{resume.education}}</p>
+        <hr>
+        <p>biography: {{resume.biography}}</p>
+        <hr>
+        <P>sumuury: {{resume.sumuury}}</P>
+    </section>
+    
+</body>
+</html>
